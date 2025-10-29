@@ -1,0 +1,27 @@
+body {
+  background-color: #808080;
+}
+h1 {
+  font-family: times new roman;
+  color: cyan
+}
+h2 {
+  font-family: cursive;
+  color: red
+}
+h3 {
+  font-family: times new roman;
+  color: green
+}
+h4 {
+  font-family: cursive;
+  color: white
+}
+h5 {
+  font-family: times new roman;
+  color: blue
+}
+h6 {
+  font-family: cursive;
+  color: gold
+}
